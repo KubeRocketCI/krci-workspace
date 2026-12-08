@@ -17,6 +17,10 @@ repos:
     url: git@github.com:KubeRocketCI/cli.git
     group: platform
     desc: "krci CLI — Cobra, talks to portal API (Go)"
+  - dir: krci-mcp-server
+    url: git@github.com:KubeRocketCI/krci-mcp-server.git
+    group: platform
+    desc: "MCP server — exposes KubeRocketCI operations to AI assistants"
   - dir: edp-tekton
     url: git@github.com:epam/edp-tekton.git
     group: devops

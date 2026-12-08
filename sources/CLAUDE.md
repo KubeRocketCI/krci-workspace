@@ -16,6 +16,9 @@ The primary web UI for the platform. Talks to the Kubernetes API directly — re
 **`cli`** — `Go` · Cobra CLI, talks to krci-portal tRPC/REST API (no direct Kubernetes access).
 The `krci` terminal tool for managing codebases, pipeline runs, deployments, and environments. Designed for both human use and AI-agent workflows (all data commands emit structured JSON).
 
+**`krci-mcp-server`** — MCP server for AI assistants.
+Exposes KubeRocketCI operations as MCP tools: build, run, status, diagnostics. Git provider neutral. Scope, language and transport: Jira epic EPMDEDP-17727.
+
 ---
 
 ### CI — Tekton
