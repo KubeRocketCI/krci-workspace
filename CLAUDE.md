@@ -19,4 +19,4 @@ Components & groups are defined in `repos.yaml` (single source of truth).
 
 ## Component Reference
 
-Deep-dive descriptions of every component — platform architecture, per-repo details, CRD groups, data flow, and agent tips — live in **`sources/CLAUDE.md`** (auto-loaded when working under `sources/`).
+The component index, data flow, cross-repo contracts and agent ownership live in **`sources/CLAUDE.md`** (auto-loaded when working under `sources/`). Repo details live in each repo's `CLAUDE.md` or `AGENTS.md`.
